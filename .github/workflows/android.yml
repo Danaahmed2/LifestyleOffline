@@ -30,7 +30,7 @@ jobs:
 
       - name: Build APK
         working-directory: LifestyleOfflineAndroid
-        run: gradle --no-daemon :app:assembleDebug
+        run: gradle --no-daemon --stacktrace :app:assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
